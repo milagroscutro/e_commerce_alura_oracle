@@ -1,0 +1,42 @@
+# =====================================================
+# Frameworks para aplicaciones con LLM
+# =====================================================
+langchain
+langchain-core
+langchain-community
+langgraph
+
+# =====================================================
+# Integración con modelos de lenguaje (LLMs)
+# =====================================================
+google-genai
+langchain-google-genai
+langchain-openai
+langchain-groq
+
+# =====================================================
+# Carga y procesamiento de documentos
+# =====================================================
+pypdf
+pymupdf
+unstructured
+beautifulsoup4
+lxml
+
+# =====================================================
+# Fragmentación de documentos
+# =====================================================
+langchain-text-splitters
+langchain-experimental
+
+# =====================================================
+# Embeddings y modelos de Hugging Face
+# =====================================================
+transformers
+langchain-huggingface
+sentence-transformers
+
+# =====================================================
+# Bases de datos vectoriales
+# =====================================================
+faiss-cpu
